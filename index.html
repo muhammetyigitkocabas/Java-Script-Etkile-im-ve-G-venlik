@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yiğit Kocabaş | Portfolyo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="ust">
+    <div class="logo">Yiğit Kocabaş</div>
+    <nav>
+      <a href="#hakkimda">Hakkımda</a>
+      <a href="#pomodoro">Pomodoro</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+    <button id="temaDugmesi" type="button" aria-label="Temayı değiştir">🌙 Karanlık mod</button>
+  </header>
+
+  <main>
+    <section id="hakkimda" class="kart">
+      <h1>Merhaba, ben Yiğit 👋</h1>
+      <p>Kodlama Okuryazarlığı (GEP1316) dersinde web sayfası yapmayı öğreniyorum.
+        Bu sayfada kendimi, çalışma alışkanlıklarımı ve bana ulaşabileceğiniz formu bulabilirsiniz.</p>
+      <ul class="etiketler">
+        <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li>
+      </ul>
+    </section>
+
+    <section id="pomodoro" class="kart">
+      <h2>Pomodoro Sayacı</h2>
+      <p class="aciklama">25 dakika odaklan, 5 dakika mola ver.</p>
+      <div id="mod" class="mod">Odaklanma</div>
+      <div id="sure" class="sure">25:00</div>
+      <div class="dugmeler">
+        <button id="baslatDugmesi" type="button">Başlat</button>
+        <button id="sifirlaDugmesi" type="button" class="ikincil">Sıfırla</button>
+      </div>
+      <p id="tamamlanan" class="aciklama">Bugün tamamlanan pomodoro: 0</p>
+    </section>
+
+    <section id="iletisim" class="kart">
+      <h2>İletişim</h2>
+      <form id="iletisimFormu" novalidate>
+        <label for="ad">Adınız</label>
+        <input type="text" id="ad" name="ad" maxlength="50" autocomplete="name">
+        <small class="hata" id="adHata"></small>
+
+        <label for="eposta">E-posta adresiniz</label>
+        <input type="email" id="eposta" name="eposta" maxlength="100" autocomplete="email">
+        <small class="hata" id="epostaHata"></small>
+
+        <label for="mesaj">Mesajınız</label>
+        <textarea id="mesaj" name="mesaj" rows="4" maxlength="500"></textarea>
+        <small class="hata" id="mesajHata"></small>
+
+        <div class="aydinlatma">
+          <strong>Aydınlatma metni:</strong> Bu formda yalnızca adınızı, e-posta adresinizi ve
+          mesajınızı istiyorum. Bu bilgiler sadece size geri dönüş yapmak için kullanılır,
+          kimseyle paylaşılmaz ve bir sunucuya gönderilmez. Sayfayı kapattığınızda silinir.
+        </div>
+        <label class="onay">
+          <input type="checkbox" id="onay"> Aydınlatma metnini okudum ve kabul ediyorum.
+        </label>
+        <small class="hata" id="onayHata"></small>
+
+        <button type="submit">Gönder</button>
+        <p id="sonuc" class="sonuc" role="status"></p>
+      </form>
+
+      <h3>Gönderilen mesajlar (bu oturum)</h3>
+      <ul id="mesajListesi" class="mesaj-listesi"></ul>
+    </section>
+  </main>
+
+  <footer>© 2026 Yiğit Kocabaş · GEP1316 Ödev 6</footer>
+  <script src="script.js"></script>
+</body>
+</html>
